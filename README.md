@@ -1,14 +1,12 @@
 # female-employee-attrition-analysis
-Female Employee Attrition Rate
-# End-to-End Employee Attrition Analysis System
 
 ## Overview
-This project is a complete **end-to-end data analytics system** that integrates:
+This project is a complete end-to-end data analytics system that integrates:
 
 - Data Collection (GUI using Tkinter)
 - Database Storage (MySQL)
 - Data Analysis (Pandas)
-- Data Visualization (Seaborn, Matplotlib, 3D Charts)
+- Data Visualization (Seaborn & Matplotlib)
 
 The system allows users to **input employee data, store it in a structured database, and generate actionable insights**, focusing on **female employee attrition trends**.
 
